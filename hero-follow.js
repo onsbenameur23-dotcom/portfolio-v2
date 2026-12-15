@@ -37,6 +37,8 @@
   const FALLBACK_IMAGE = {};
   const srcFor = (code) => `${BASE_PATH}${FALLBACK_IMAGE[code] || code}${EXT}`;
 
+  const tr = (t) => (window.ONS_I18N ? window.ONS_I18N.tr(t) : t);
+
   const dirLabelEl = document.getElementById('gaze-dir-label');
   const calloutTextEl = document.getElementById('gaze-callout-text');
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -67,6 +69,10 @@
   } else {
     window.addEventListener('load', () => setTimeout(preloadGazeImages, 200), { once: true });
   }
+
+  document.addEventListener('ons:lang', () => {
+    if (dirLabelEl) dirLabelEl.textContent = tr(GAZE_LABELS[currentCode]);
+  });
 
   function applyPoseLoop() {
     if (prefersReducedMotion) {
@@ -107,13 +113,13 @@
     if (!GAZE_LABELS[code] || code === currentCode) return;
     currentCode = code;
     img.src = srcFor(code);
-    if (dirLabelEl) dirLabelEl.textContent = GAZE_LABELS[code];
+    if (dirLabelEl) dirLabelEl.textContent = tr(GAZE_LABELS[code]);
   }
 
   function setGaze(code, message, temporaryMs = 3400) {
     if (!GAZE_LABELS[code]) return;
     updateGazeImage(code);
-    if (message && calloutTextEl) calloutTextEl.textContent = message;
+    if (message && calloutTextEl) calloutTextEl.textContent = tr(message);
 
     const vec = GAZE_VECTORS[code] || { nx: 0, ny: 0 };
     kickPoseLoop(vec.nx, vec.ny);
@@ -228,6 +234,6 @@
   img.addEventListener('click', () => {
     const nextCode = cycleOrder[cycleIdx % cycleOrder.length];
     cycleIdx += 1;
-    setGaze(nextCode, `Regard orienté : ${GAZE_LABELS[nextCode]}.`, 2800);
+    setGaze(nextCode, tr(`Regard orienté : ${GAZE_LABELS[nextCode]}.`), 2800);
   });
 })();
