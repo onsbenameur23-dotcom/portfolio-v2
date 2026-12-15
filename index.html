@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="pastel" data-lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ons Ben Ameur — Portfolio | Data Analyst, BI &amp; Informatique de Gestion</title>
+  <meta
+    name="description"
+    content="Portfolio d'Ons Ben Ameur — Informatique de gestion (Business Computing) à l'ESSECT Tunis. Recherche de stage en Data Analysis, Business Intelligence et Transformation digitale."
+  />
+  <meta name="theme-color" content="#d95d8a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="preload" as="image" href="assets/avatar/g-1-1.png" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Aller au contenu principal</a>
+
+  <!-- Barre de progression de lecture pilotée par animation-timeline: scroll() -->
+  <div class="read-progress" aria-hidden="true"></div>
+
+  <!-- Barre supérieure style macOS -->
+  <header class="macos-menubar" role="banner">
+    <div class="menubar-left">
+      <a href="#hero" class="menubar-brand" aria-label="Ons.OS Accueil">
+        <span class="brand-dot" aria-hidden="true">✦</span>
+        <strong>Ons.OS</strong>
+      </a>
+      <nav class="menubar-nav" aria-label="Navigation principale">
+        <a href="#hero" data-i18n="nav_home">Accueil</a>
+        <a href="#profil" data-i18n="nav_profile">Profil &amp; Stack</a>
+        <a href="#projets" data-i18n="nav_projects">Projets</a>
+        <a href="#sql-lab" data-i18n="nav_sql">SQL &amp; SI</a>
+        <a href="#parcours" data-i18n="nav_journey">Parcours</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="menubar-right">
+      <button type="button" class="pill-control" id="lang-toggle" aria-label="Changer de langue (FR/EN)">
+        <span aria-hidden="true">🌐</span>
+        <span id="lang-label">FR</span>
+      </button>
+      <button type="button" class="pill-control" id="theme-toggle" aria-label="Changer le thème visuel">
+        <span id="theme-icon" aria-hidden="true">🌸</span>
+        <span id="theme-label" data-i18n="theme_pastel">Pastel</span>
+      </button>
+      <span class="menubar-clock" id="tunis-clock" aria-live="off">Tunis · --:--</span>
+    </div>
+  </header>
+
+  <main id="main-content" class="desktop-canvas">
+    <!-- ==================== 1. HERO : CLARTÉ EN 5 SECONDES + AVATAR SANS BACKGROUND ==================== -->
+    <section id="hero" class="section-block hero-section" aria-labelledby="hero-title">
+      <div class="os-window hero-window">
+        <div class="window-chrome">
+          <div class="traffic-lights" aria-hidden="true">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="window-address">
+            <span aria-hidden="true">🔒</span>
+            <span>ons-benameur.dev/portfolio</span>
+          </div>
+          <div class="window-status">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span data-i18n="hero_status">Recherche Stage · Data, Dev &amp; BI</span>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <div class="floating-note note-top-left parallax-float" aria-hidden="true">
+            <span>ESSECT Tunis · L2</span>
+          </div>
+          <div class="floating-note note-bottom-right parallax-float-alt" aria-hidden="true">
+            <span>SQL · BI · UML · Odoo · Dev</span>
+          </div>
+
+          <div class="hero-top-banner">
+            <p class="hero-eyebrow" data-i18n="hero_eyebrow">
+              INFORMATIQUE DE GESTION · BUSINESS COMPUTING
+            </p>
+            <div class="editorial-title-wrap">
+              <h1 id="hero-title" class="editorial-display" aria-label="Portfolio Ons Ben Ameur">
+                <span class="display-bg" aria-hidden="true">PORTFOLIO</span>
+                <span class="display-script">Ons Ben Ameur</span>
+              </h1>
+            </div>
+            <p class="hero-lead" data-i18n="hero_lead">
+              Étudiante en <strong>2ᵉ année d’informatique de gestion</strong> à l’<strong>ESSECT</strong>, passionnée par l’<strong>analyse de données</strong>, la <strong>Business Intelligence</strong>, les <strong>systèmes d’information</strong> et le <strong>développement</strong>.
+            </p>
+            <div class="gaze-callout" id="gaze-callout" role="status" aria-live="polite">
+              <span class="gaze-callout-dot" aria-hidden="true">✦</span>
+              <span id="gaze-callout-text" data-i18n="gaze_default">
+                Déplace ton curseur ou clique sur un pôle autour d'Ons : son regard te suit !
+              </span>
+            </div>
+          </div>
+
+          <!-- Scène centrale : avatar détouré sans background au milieu + pôles interactifs -->
+          <div class="scattered-arena">
+            <div class="scatter-col scatter-left">
+              <button
+                type="button"
+                class="scatter-node node-a is-active"
+                data-gaze="g-0-0"
+                data-target="#profil"
+                data-focus-text="Développement &amp; Web : Java, C, C#, JavaScript, HTML5 &amp; CSS3."
+              >
+                <span class="scatter-title">💻 Dev &amp; Web</span>
+                <span class="scatter-sub">Java · C · C# · JS</span>
+              </button>
+              <button
+                type="button"
+                class="scatter-node node-b"
+                data-gaze="g-0-1"
+                data-target="#sql-lab"
+                data-focus-text="Data &amp; SQL : modélisation relationnelle, requêtes analytiques et BI."
+              >
+                <span class="scatter-title">🗄️ Data &amp; SQL</span>
+                <span class="scatter-sub">BDD · Requêtes · BI</span>
+              </button>
+              <button
+                type="button"
+                class="scatter-node node-c"
+                data-gaze="g-0-2"
+                data-target="#profil"
+                data-focus-text="Odoo ERP &amp; Création : Stock, Facturation, GitHub, Canva &amp; montage vidéo."
+              >
+                <span class="scatter-title">⚙️ Odoo &amp; Design</span>
+                <span class="scatter-sub">ERP · Git · Canva · VN</span>
+              </button>
+            </div>
+
+            <!-- Photo centrale sans background -->
+            <div class="center-avatar-wrap">
+              <div class="sticker-stage">
+                <div class="sticker-aura" aria-hidden="true"></div>
+                <figure class="personal-sticker-wrap">
+                  <img
+                    src="assets/avatar/g-1-1.png"
+                    alt="Avatar 3D détouré d'Ons Ben Ameur au centre qui suit le curseur"
+                    class="personal-sticker"
+                    width="340"
+                    height="340"
+                    fetchpriority="high"
+                    decoding="sync"
+                  />
+                  <figcaption class="sticker-badge">
+                    <span class="badge-heart" aria-hidden="true">♡</span>
+                    <span id="gaze-dir-label">Centre · g-1-1</span>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="scatter-col scatter-right">
+              <button
+                type="button"
+                class="scatter-node node-d"
+                data-gaze="g-2-0"
+                data-target="#approche"
+                data-focus-text="Systèmes d'information &amp; UML : analyse métier, Business Analysis &amp; CRM."
+              >
+                <span class="scatter-title">📐 SI · UML · BA</span>
+                <span class="scatter-sub">Analyse &amp; Processus</span>
+              </button>
+              <button
+                type="button"
+                class="scatter-node node-e"
+                data-gaze="g-2-1"
+                data-target="#projets"
+                data-focus-text="Projets universitaires &amp; personnels : SarOns, Mytek, Atelier C et dépôts GitHub."
+              >
+                <span class="scatter-title">🚀 Projets</span>
+                <span class="scatter-sub">Univ · GitHub · C</span>
+              </button>
+              <button
+                type="button"
+                class="scatter-node node-f"
+                data-gaze="g-2-2"
+                data-target="#parcours"
+                data-focus-text="Certifications &amp; Engagement : Hedera (HCF · HCDA · HBF), InfoLab ESSECT &amp; Croissant-Rouge."
+              >
+                <span class="scatter-title">🎓 Certifs &amp; Clubs</span>
+                <span class="scatter-sub">Hedera · InfoLab · CRT</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- CTA immédiats (Clarté 5 secondes) -->
+          <div class="hero-actions-center">
+            <a href="#projets" class="btn btn-primary btn-magnetic" data-i18n="hero_cta_projects">
+              Découvrir mes projets <span aria-hidden="true">→</span>
+            </a>
+            <a
+              href="https://canva.link/c3w3wvwacp40fid"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-canva btn-magnetic"
+            >
+              🎨 Portfolio Canva ↗
+            </a>
+            <button type="button" class="btn btn-soft btn-magnetic" id="hero-cv" data-i18n="hero_cta_cv">
+              📄 Mon CV
+            </button>
+            <a href="#contact" class="btn btn-soft btn-magnetic" data-i18n="hero_cta_contact">
+              ✉ Contact
+            </a>
+            <a
+              href="https://www.linkedin.com/in/ons-benameur-a55534248"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-magnetic"
+            >
+              LinkedIn ↗
+            </a>
+            <a
+              href="https://github.com/onsbenameur23-dotcom"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-magnetic"
+            >
+              GitHub ↗
+            </a>
+          </div>
+
+          <dl class="hero-metrics hero-metrics-bottom">
+            <div
+              class="metric-item"
+              data-gaze="g-0-2"
+              data-target="#parcours"
+              data-focus-text="Formation : Étudiante en 2ᵉ année d'Informatique de gestion (Business Computing) à l'ESSECT Tunis."
+            >
+              <dt data-i18n="metric_school_label">Formation</dt>
+              <dd>ESSECT Tunis · L2</dd>
+            </div>
+            <div
+              class="metric-item"
+              data-gaze="g-1-2"
+              data-target="#parcours"
+              data-focus-text="Certifications : Hedera Certified Foundation (HCF), Developer Associate (HCDA) &amp; Business Foundation (HBF)."
+            >
+              <dt data-i18n="metric_cert_label">Certifications</dt>
+              <dd>Hedera (HCF · HCDA · HBF)</dd>
+            </div>
+            <div
+              class="metric-item"
+              data-gaze="g-2-2"
+              data-target="#contact"
+              data-focus-text="Objectifs : Stage Informatique de gestion, Data, Développement ou Business Intelligence."
+            >
+              <dt data-i18n="metric_target_label">Objectif Stage</dt>
+              <dd>Data · Dev · BI</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. SCROLL NARRATIF : MON APPROCHE ==================== -->
+    <section id="approche" class="section-block scroll-reveal" aria-labelledby="approche-heading">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="story_kicker">01 · SCROLL NARRATIF</span>
+        <h2 id="approche-heading" class="section-title" data-i18n="story_title">
+          De la donnée brute <span class="script-accent">à la décision</span>
+        </h2>
+      </div>
+
+      <div class="narrative-layout">
+        <!-- Colonne sticky qui reste fixée pendant le scroll des étapes -->
+        <aside class="os-card narrative-sticky">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">methode_ons.workflow</span>
+          </div>
+          <div class="card-body">
+            <p class="sticky-eyebrow" data-i18n="sticky_eyebrow">PROFIL SEI &amp; MÉTHODOLOGIE</p>
+            <h3 id="sticky-step-title">1. Comprendre &amp; Structurer</h3>
+            <p id="sticky-step-desc">
+              Analyser le besoin métier, modéliser les entités (UML / relationnel) et poser des bases SQL propres avant de coder.
+            </p>
+            <div class="sticky-pills" aria-hidden="true">
+              <span class="sticky-pill is-active" data-step="0">01 · Data &amp; UML</span>
+              <span class="sticky-pill" data-step="1">02 · Dev &amp; ERP</span>
+              <span class="sticky-pill" data-step="2">03 · BI &amp; Impact</span>
+            </div>
+            <figure class="sticky-preview">
+              <img
+                src="assets/projects/profil-sei.png"
+                alt="Synthèse du profil SEI d'Ons Ben Ameur : Social, Entreprenant, Investigateur"
+                loading="lazy"
+                decoding="async"
+                width="960"
+                height="540"
+              />
+              <figcaption>
+                Profil SEI : <strong>Social · Entreprenant · Investigateur</strong>
+                <a
+                  href="https://canva.link/c3w3wvwacp40fid"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-link"
+                >
+                  Ouvrir mon Portfolio Canva ↗
+                </a>
+              </figcaption>
+            </figure>
+          </div>
+        </aside>
+
+        <!-- Étapes narratives qui s'animent au défilement -->
+        <div class="narrative-steps">
+          <article class="os-card story-step tilt-card" data-step="0">
+            <div class="card-body">
+              <span class="step-badge">01 · Investigateur</span>
+              <h4>Collecte, Modélisation &amp; SQL</h4>
+              <p>
+                Traduction des processus d'entreprise en schémas relationnels clairs, écriture de requêtes SQL fiables et vérification de l'intégrité des données.
+              </p>
+            </div>
+          </article>
+
+          <article class="os-card story-step tilt-card" data-step="1">
+            <div class="card-body">
+              <span class="step-badge">02 · Entreprenant</span>
+              <h4>Développement, Structures &amp; ERP Odoo</h4>
+              <p>
+                Développement d'applications structurées (C, Java, C#, JavaScript) et paramétrage des flux de gestion (Odoo Stock &amp; Facturation) avec versioning Git/GitHub.
+              </p>
+            </div>
+          </article>
+
+          <article class="os-card story-step tilt-card" data-step="2">
+            <div class="card-body">
+              <span class="step-badge">03 · Social</span>
+              <h4>Business Intelligence &amp; Restitution</h4>
+              <p>
+                Synthèse des résultats pour les décideurs, cartographie phygital/CRM et communication visuelle claire (Canva, présentations et travail en équipe).
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PROFIL & COMPÉTENCES ==================== -->
+    <section id="profil" class="section-block scroll-reveal" aria-labelledby="profil-heading">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="profile_kicker">02 · À PROPOS &amp; COMPÉTENCES</span>
+        <h2 id="profil-heading" class="section-title" data-i18n="profile_title">
+          Double profil <span class="script-accent">Tech &amp; Business</span>
+        </h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="os-card bento-about tilt-card">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">profil.md</span>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="about_subtitle">Qui suis-je ?</h3>
+            <p data-i18n="about_p1">
+              Étudiante en <strong>2ᵉ année de Licence en Informatique de gestion (Business Computing)</strong> à l’École Supérieure des Sciences Économiques et Commerciales de Tunis (<strong>ESSECT</strong>), je combine une base technique solide (programmation, SQL, modélisation UML) avec une vision claire des systèmes d’information et de la gestion.
+            </p>
+            <p data-i18n="about_p2">
+              Intéressée par l’<strong>analyse de données</strong>, la <strong>Business Intelligence</strong> et les nouvelles technologies, je recherche un stage pour mettre mes compétences en pratique et contribuer à des projets concrets.
+            </p>
+            <div class="info-pills">
+              <span>📍 Aïn Zaghouan, Tunisie</span>
+              <span>🎓 Bac Maths — Mention Assez Bien</span>
+              <span>🎯 Data · Dev · BI</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="os-card bento-stack tilt-card">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">competences.json</span>
+          </div>
+          <div class="card-body">
+            <div class="skill-groups">
+              <div class="skill-group">
+                <h4 data-i18n="skill_prog">Programmation &amp; Développement Web</h4>
+                <div class="tag-list">
+                  <button type="button" class="tag tag-rose skill-click" data-gaze="g-0-0" data-focus-text="Java : programmation orientée objet.">Java</button>
+                  <button type="button" class="tag tag-rose skill-click" data-gaze="g-0-1" data-focus-text="Langage C : listes chaînées, pointeurs et structures de données.">C</button>
+                  <button type="button" class="tag tag-rose skill-click" data-gaze="g-0-2" data-focus-text="C# : développement applicatif structuré.">C#</button>
+                  <button type="button" class="tag tag-rose skill-click" data-gaze="g-1-0" data-focus-text="JavaScript : interfaces web dynamiques et chatbots.">JavaScript</button>
+                  <button type="button" class="tag skill-click" data-gaze="g-1-2" data-focus-text="HTML5 : sémantique, accessibilité et structure.">HTML5</button>
+                  <button type="button" class="tag skill-click" data-gaze="g-2-2" data-focus-text="CSS3 : responsive design, animations et thèmes.">CSS3</button>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4 data-i18n="skill_db">Bases de données &amp; Systèmes</h4>
+                <div class="tag-list">
+                  <button type="button" class="tag tag-lilac skill-click" data-gaze="g-2-0" data-focus-text="SQL : requêtes, jointures, filtrage et analyse de données.">SQL</button>
+                  <button type="button" class="tag tag-lilac skill-click" data-gaze="g-2-1" data-focus-text="Bases de données relationnelles : modélisation, clés et intégrité." data-i18n="tag_rdb">Bases de données relationnelles</button>
+                  <button type="button" class="tag tag-lilac skill-click" data-gaze="g-2-2" data-focus-text="Systèmes d’information : alignement processus métiers et SI." data-i18n="tag_si">Systèmes d’information</button>
+                  <button type="button" class="tag tag-lilac skill-click" data-gaze="g-1-0" data-focus-text="UML : cas d'usage, diagrammes de classes et conception SI.">UML</button>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4 data-i18n="skill_erp">Outils, ERP &amp; Création numérique</h4>
+                <div class="tag-list">
+                  <button type="button" class="tag tag-peach skill-click" data-gaze="g-2-0" data-focus-text="Git &amp; GitHub : versioning et collaboration.">Git &amp; GitHub</button>
+                  <button type="button" class="tag tag-peach skill-click" data-gaze="g-0-2" data-focus-text="Odoo (ERP) : modules Stock et Facturation.">Odoo (ERP)</button>
+                  <button type="button" class="tag skill-click" data-gaze="g-1-1" data-focus-text="Canva : présentations, supports visuels et affiches.">Canva</button>
+                  <button type="button" class="tag skill-click" data-gaze="g-0-0" data-focus-text="Design graphique : identité visuelle et mise en page.">Design graphique</button>
+                  <button type="button" class="tag skill-click" data-gaze="g-2-2" data-focus-text="VN / CapCut : montage vidéo dynamique.">VN / CapCut</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="os-card bento-languages tilt-card">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">langues.csv</span>
+          </div>
+          <div class="card-body">
+            <h4 data-i18n="lang_heading">Langues</h4>
+            <ul class="lang-bars">
+              <li>
+                <div class="lang-row"><span data-i18n="lang_ar">Arabe</span><span>Maternelle</span></div>
+                <div class="bar-track"><span class="bar-fill" style="width: 100%"></span></div>
+              </li>
+              <li>
+                <div class="lang-row"><span data-i18n="lang_fr">Français</span><span>B2</span></div>
+                <div class="bar-track"><span class="bar-fill" style="width: 80%"></span></div>
+              </li>
+              <li>
+                <div class="lang-row"><span data-i18n="lang_en">Anglais</span><span>B1</span></div>
+                <div class="bar-track"><span class="bar-fill" style="width: 65%"></span></div>
+              </li>
+              <li>
+                <div class="lang-row"><span data-i18n="lang_tr">Turc</span><span>A2</span></div>
+                <div class="bar-track"><span class="bar-fill" style="width: 45%"></span></div>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="os-card bento-softskills tilt-card">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">savoir_etre.txt</span>
+          </div>
+          <div class="card-body">
+            <h4 data-i18n="soft_heading">Analyse &amp; Savoir-être</h4>
+            <div class="tag-list">
+              <span class="tag" data-i18n="s_analysis">Analyse &amp; Résolution de problèmes</span>
+              <span class="tag" data-i18n="s_comm">Communication</span>
+              <span class="tag" data-i18n="s_team">Travail en équipe</span>
+              <span class="tag" data-i18n="s_org">Organisation</span>
+              <span class="tag" data-i18n="s_lead">Leadership</span>
+              <span class="tag" data-i18n="s_init">Prise d’initiative</span>
+              <span class="tag" data-i18n="s_auto">Autonomie</span>
+              <span class="tag" data-i18n="s_cur">Curiosité &amp; Créativité</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROJETS UNIVERSITAIRES & PERSONNELS ==================== -->
+    <section id="projets" class="section-block scroll-reveal" aria-labelledby="projets-heading">
+      <div class="section-header-row">
+        <div>
+          <span class="section-kicker" data-i18n="proj_kicker">03 · PROJETS</span>
+          <h2 id="projets-heading" class="section-title" data-i18n="proj_title">
+            Projets <span class="script-accent">Universitaires &amp; Personnels</span>
+          </h2>
+        </div>
+
+        <div class="filter-pills" role="tablist" aria-label="Filtrer les projets">
+          <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="filter_all">Tous</button>
+          <button type="button" class="filter-btn" data-filter="uni" data-i18n="filter_uni">Projets Universitaires</button>
+          <button type="button" class="filter-btn" data-filter="perso" data-i18n="filter_perso">Projets Personnels (GitHub)</button>
+          <button type="button" class="filter-btn" data-filter="dev" data-i18n="filter_dev">Développement</button>
+          <button type="button" class="filter-btn" data-filter="eb" data-i18n="filter_eb">E-Business &amp; SI</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Projet 1 : SarOns -->
+        <article class="os-card project-card tilt-card" data-category="dev" data-scope="uni" style="view-transition-name: card-sarons">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">2026 · Web &amp; IA</span>
+          </div>
+          <figure class="project-thumb">
+            <img
+              src="assets/projects/sarons-chatbot.png"
+              alt="Présentation du projet SarOns, assistant IA généraliste dans le navigateur"
+              loading="lazy"
+              decoding="async"
+              width="960"
+              height="600"
+            />
+          </figure>
+          <div class="card-body">
+            <div class="project-badge-row">
+              <span class="pill-tag rose">HTML · CSS · JS</span>
+              <span class="pill-tag">Binôme · ESSECT L2</span>
+            </div>
+            <h3 data-i18n="p2_title">SarOns — Assistant IA &amp; Chatbot Web</h3>
+            <p data-i18n="p2_desc">
+              Conception d’un assistant conversationnel web réactif directement dans le navigateur (avec Sarra Arbaoui, encadré par Mme Asma Ben Ammar).
+            </p>
+            <div class="case-mini-grid">
+              <div><strong>Processus :</strong> maquettage UX → logique JS → tests flux</div>
+              <div><strong>Résultat :</strong> interface fluide sans rechargement, soutenance 35 slides</div>
+            </div>
+            <button type="button" class="card-link-btn" data-project="sarons" data-i18n="btn_details">
+              Voir les détails →
+            </button>
+          </div>
+        </article>
+
+        <!-- Projet 2 : Mytek -->
+        <article class="os-card project-card tilt-card" data-category="eb" data-scope="uni" style="view-transition-name: card-mytek">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">2026 · E-Business &amp; Terrain</span>
+          </div>
+          <figure class="project-thumb">
+            <img
+              src="assets/projects/mytek-phygital.png"
+              alt="Schéma de l'écosystème phygital de Mytek : de l'expérience digitale à l'expérience physique"
+              loading="lazy"
+              decoding="async"
+              width="960"
+              height="600"
+            />
+          </figure>
+          <div class="card-body">
+            <div class="project-badge-row">
+              <span class="pill-tag rose">Marketing Digital</span>
+              <span class="pill-tag">Projet universitaire</span>
+            </div>
+            <h3 data-i18n="p1_title">Écosystème phygital de Mytek</h3>
+            <p data-i18n="p1_desc">
+              Analyse du parcours client et de la synergie entre le site e-commerce mytek.tn et les points de vente physiques.
+            </p>
+            <div class="case-mini-grid">
+              <div><strong>Processus :</strong> visite terrain + entretiens responsables métiers</div>
+              <div><strong>Résultat :</strong> cartographie omnicanale complète &amp; recommandations</div>
+            </div>
+            <button type="button" class="card-link-btn" data-project="mytek" data-i18n="btn_details">
+              Voir les détails →
+            </button>
+          </div>
+        </article>
+
+        <!-- Projet 3 : Gestion des tâches en C -->
+        <article class="os-card project-card tilt-card" data-category="dev" data-scope="uni" style="view-transition-name: card-atelier">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">2025 · Langage C &amp; ASD 2</span>
+          </div>
+          <figure class="project-thumb">
+            <img
+              src="assets/projects/atelier-c.png"
+              alt="Présentation du projet ASD 2 : Gestion des tâches d'un atelier en langage C"
+              loading="lazy"
+              decoding="async"
+              width="960"
+              height="600"
+            />
+          </figure>
+          <div class="card-body">
+            <div class="project-badge-row">
+              <span class="pill-tag rose">Langage C</span>
+              <span class="pill-tag">Structures de données</span>
+            </div>
+            <h3 data-i18n="p3_title">Gestion des tâches d’un atelier</h3>
+            <p data-i18n="p3_desc">
+              Application console en C développée en ASD 2 (avec Sarra Arbaoui) pour planifier, trier et suivre les tâches d’un atelier.
+            </p>
+            <div class="case-mini-grid">
+              <div><strong>Choix technique :</strong> listes chaînées &amp; structures modulaires</div>
+              <div><strong>Résultat :</strong> CRUD complet en mémoire, tri dynamique &amp; code fiable</div>
+            </div>
+            <button type="button" class="card-link-btn" data-project="atelier" data-i18n="btn_details">
+              Voir les détails →
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 5. EXPLORATEUR SQL & GITHUB ==================== -->
+    <section id="sql-lab" class="section-block scroll-reveal" aria-labelledby="sql-heading">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="sql_kicker">04 · ESPACE DATA, SQL &amp; CODE</span>
+        <h2 id="sql-heading" class="section-title" data-i18n="sql_title">
+          Explorateur <span class="script-accent">SQL &amp; GitHub</span>
+        </h2>
+      </div>
+
+      <div class="os-window sql-window">
+        <div class="window-chrome">
+          <div class="traffic-lights" aria-hidden="true">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="window-address">ons_portfolio.db — SQL Query Runner</div>
+          <div class="window-status" id="sql-meta">4 lignes retournées · 0.002s</div>
+        </div>
+
+        <div class="sql-body">
+          <div class="sql-queries">
+            <span class="sql-hint" data-i18n="sql_hint">Clique sur une requête :</span>
+            <button type="button" class="sql-btn is-active" data-query="profil">SELECT * FROM profil_ons;</button>
+            <button type="button" class="sql-btn" data-query="bdd">SELECT pole, competence FROM stack_si;</button>
+            <button type="button" class="sql-btn" data-query="certifs">SELECT titre, annee FROM certifications;</button>
+            <button type="button" class="sql-btn" data-query="erp">SELECT module, usage FROM erp_odoo;</button>
+          </div>
+
+          <div class="sql-result-wrap">
+            <table class="sql-table" id="sql-table">
+              <thead></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="os-window github-window" id="github">
+        <div class="window-chrome">
+          <div class="traffic-lights" aria-hidden="true">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="window-address">github.com/onsbenameur23-dotcom</div>
+          <div class="window-status" id="gh-status">Dépôts publics</div>
+        </div>
+        <div class="card-body">
+          <div id="gh-list" class="gh-list" aria-live="polite">
+            <p class="gh-state">Chargement des dépôts GitHub…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. PARCOURS, CERTIFICATIONS & ENGAGEMENTS ==================== -->
+    <section id="parcours" class="section-block scroll-reveal" aria-labelledby="parcours-heading">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="journey_kicker">05 · PARCOURS &amp; ENGAGEMENTS</span>
+        <h2 id="parcours-heading" class="section-title" data-i18n="journey_title">
+          Formations, <span class="script-accent">Certifications &amp; Terrain</span>
+        </h2>
+      </div>
+
+      <div class="journey-grid">
+        <article class="os-card tilt-card">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">formation.log</span>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="edu_heading">Formation académique</h3>
+            <ul class="timeline-list">
+              <li>
+                <span class="tl-date">2025 – Présent</span>
+                <strong>Licence en Informatique de gestion (Business Computing)</strong>
+                <p>ESSECT — École Supérieure des Sciences Économiques et Commerciales de Tunis</p>
+              </li>
+              <li>
+                <span class="tl-date">2024 – 2025</span>
+                <strong>Baccalauréat Mathématiques — Mention Assez Bien</strong>
+                <p>Lycée Laouina, Tunisie · Solide base en logique et algorithmique</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="os-card tilt-card">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">certifications.json</span>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="cert_heading">Certifications &amp; Workshops</h3>
+            <ul class="timeline-list">
+              <li>
+                <span class="tl-date">Nov. 2026 · Hedera</span>
+                <strong>Certifications officielles The Hashgraph Association</strong>
+                <div class="cert-links">
+                  <a href="assets/certs/Hedera_HCF.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill">
+                    <span>📄 Certified Foundation (HCF) · 20 Nov.</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="assets/certs/Hedera_HCDA.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill">
+                    <span>📄 Certified Developer Associate (HCDA) · 25 Nov.</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="assets/certs/Hedera_HBF.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill">
+                    <span>📄 Business Foundation (HBF) · 30 Nov.</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </li>
+              <li>
+                <span class="tl-date">Oct – Nov 2026</span>
+                <strong>Design graphique &amp; Montage vidéo (Canva, VN, CapCut)</strong>
+                <p>Création visuelle et montage dynamique pour communication digitale</p>
+              </li>
+              <li>
+                <span class="tl-date">Été 2026</span>
+                <strong>Odoo (ERP) — Workshop pratique de 3 jours</strong>
+                <p>Prise en main des modules Stock et Facturation</p>
+              </li>
+              <li>
+                <span class="tl-date">2025</span>
+                <strong>Formation certifiante Git &amp; GitHub</strong>
+                <p>Gestion de versions et workflows collaboratifs</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="os-card tilt-card">
+          <div class="card-bar">
+            <span class="mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="card-filename">engagement_terrain.md</span>
+          </div>
+          <figure class="project-thumb">
+            <img
+              src="assets/projects/croissant-rouge.jpg"
+              alt="Ons Ben Ameur sur le terrain lors d'une action solidaire avec le Croissant-Rouge tunisien"
+              loading="lazy"
+              decoding="async"
+              width="600"
+              height="600"
+            />
+          </figure>
+          <div class="card-body">
+            <h3 data-i18n="assoc_heading">Expériences associatives</h3>
+            <ul class="timeline-list">
+              <li>
+                <span class="tl-date">En cours</span>
+                <strong>Département Communication — InfoLab (ESSECT)</strong>
+                <p>Organisation, couverture d’événements, création visuelle et montage vidéo</p>
+              </li>
+              <li>
+                <span class="tl-date">2022 – 2023</span>
+                <strong>Responsable jeunesse — Croissant-Rouge tunisien</strong>
+                <p>Coordination sur le terrain, collecte/distribution de dons &amp; certificat de premiers secours</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT ==================== -->
+    <section id="contact" class="section-block scroll-reveal" aria-labelledby="contact-heading">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="contact_kicker">06 · DISPONIBLE POUR UN STAGE</span>
+        <h2 id="contact-heading" class="section-title">
+          Construisons <span class="script-accent">ensemble</span>
+        </h2>
+      </div>
+
+      <div class="os-window contact-window">
+        <div class="window-chrome">
+          <div class="traffic-lights" aria-hidden="true">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="window-address">message://onsbenameur23@gmail.com</div>
+          <div class="window-status">Réponse rapide</div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-lead" data-i18n="contact_desc">
+              À la recherche d’un stage en <strong>Data Analysis, Business Intelligence, Informatique de gestion ou Transformation digitale</strong>. Discutons-en !
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-chip">
+                <span class="chip-label">Email</span>
+                <div class="chip-value-row">
+                  <a href="mailto:onsbenameur23@gmail.com">onsbenameur23@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="onsbenameur23@gmail.com" aria-label="Copier l'adresse email">
+                    Copier
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-chip">
+                <span class="chip-label" data-i18n="phone_label">Téléphone</span>
+                <div class="chip-value-row">
+                  <a href="tel:+21627151011">+216 27 151 011</a>
+                  <button type="button" class="copy-btn" data-copy="+216 27 151 011" aria-label="Copier le numéro de téléphone">
+                    Copier
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-chip">
+                <span class="chip-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/ons-benameur-a55534248" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/ons-benameur-a55534248 ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="field">
+              <label for="c-name" data-i18n="form_name">Votre nom / Entreprise</label>
+              <input id="c-name" name="name" type="text" required autocomplete="organization" placeholder="Ex. Société DataTech" />
+            </div>
+            <div class="field">
+              <label for="c-subject" data-i18n="form_subject">Sujet</label>
+              <input id="c-subject" name="subject" type="text" required placeholder="Proposition de stage Data / BI / Digital" />
+            </div>
+            <div class="field">
+              <label for="c-msg" data-i18n="form_msg">Message</label>
+              <textarea id="c-msg" name="message" rows="4" required placeholder="Bonjour Ons, nous souhaitons échanger avec vous..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-magnetic" data-i18n="form_send">
+              Envoyer un message ✉
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Ons Ben Ameur · Portfolio Informatique de Gestion (ESSECT Tunis)</p>
+  </footer>
+
+  <!-- Dock flottant en bas -->
+  <nav class="floating-dock" aria-label="Accès rapide">
+    <a href="#hero" class="dock-item" aria-label="Accueil" title="Accueil"><span aria-hidden="true">✦</span></a>
+    <a href="#approche" class="dock-item" aria-label="Approche" title="Approche"><span aria-hidden="true">◎</span></a>
+    <a href="#projets" class="dock-item" aria-label="Études de cas" title="Études de cas"><span aria-hidden="true">❖</span></a>
+    <a href="#sql-lab" class="dock-item" aria-label="SQL & GitHub" title="SQL & GitHub"><span class="dock-in" aria-hidden="true">DB</span></a>
+    <a href="#contact" class="dock-item" aria-label="Contact" title="Contact"><span aria-hidden="true">✉</span></a>
+  </nav>
+
+  <!-- Modale Étude de cas complète -->
+  <dialog id="project-modal" class="os-dialog" aria-labelledby="modal-title">
+    <div class="window-chrome">
+      <div class="traffic-lights" aria-hidden="true">
+        <span class="dot red close-modal"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <div class="window-address" id="modal-filename">etude_de_cas.md</div>
+      <button type="button" class="modal-close-text close-modal" aria-label="Fermer la fiche">✕</button>
+    </div>
+    <div class="dialog-body">
+      <span class="pill-tag rose" id="modal-tag">Projet</span>
+      <h3 id="modal-title">Titre du projet</h3>
+      <p id="modal-summary">Description</p>
+      <div class="modal-case-blocks">
+        <div class="case-block">
+          <h4>1. Processus</h4>
+          <p id="modal-process"></p>
+        </div>
+        <div class="case-block">
+          <h4>2. Choix clés</h4>
+          <p id="modal-choices"></p>
+        </div>
+        <div class="case-block">
+          <h4>3. Résultats</h4>
+          <p id="modal-results"></p>
+        </div>
+      </div>
+      <h4>Outils &amp; compétences</h4>
+      <div id="modal-stack" class="tag-list"></div>
+    </div>
+  </dialog>
+
+  <!-- Modale CV PDF -->
+  <dialog id="cv-modal" class="os-dialog cv-dialog" aria-labelledby="cv-modal-title">
+    <div class="window-chrome">
+      <div class="traffic-lights" aria-hidden="true">
+        <span class="dot red close-cv"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <div class="window-address" id="cv-modal-title">CV_Ons_Ben_Ameur.pdf</div>
+      <div class="cv-actions">
+        <a href="assets/CV_Ons_Ben_Ameur.pdf" download class="copy-btn">Télécharger PDF</a>
+        <button type="button" class="modal-close-text close-cv" aria-label="Fermer le CV">✕</button>
+      </div>
+    </div>
+    <iframe src="assets/CV_Ons_Ben_Ameur.pdf" title="CV d'Ons Ben Ameur" class="cv-iframe"></iframe>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="hero-follow.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
